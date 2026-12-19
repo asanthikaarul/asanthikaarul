@@ -1,5 +1,5 @@
 <div align="center">
-# Hi 👋, I'm Asanthika A
+Hi 👋, I'm Asanthika A
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:F472B6,100:A78BFA&height=250&section=header&text=ASANTHIKA%20A&fontSize=55&fontColor=E879F9&animation=fadeIn" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=F472B6&center=true&vCenter=true&width=600&lines=Hello+World!;Aspiring+Software+Developer;Computer+Science+Engineering+Student;Python+%7C+Java+%7C+C;Exploring+Web+Development" />
