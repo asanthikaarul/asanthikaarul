@@ -178,7 +178,23 @@ product development.
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=asanthikaarul&bg_color=191724&color=F472B6&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 ---
+## 🌸 My Contribution Garden
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/asanthikaarul/asanthikaarul/output/snake-dark.svg">
+
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/asanthikaarul/asanthikaarul/output/snake.svg">
+
+  <img alt="Pink Contribution Snake"
+    src="https://raw.githubusercontent.com/asanthikaarul/asanthikaarul/output/snake.svg"
+    width="100%">
+</picture>
+
+</div>
 ## 💌 Connect With Me
 
 <div align="center">
